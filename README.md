@@ -1,5 +1,7 @@
 # WageMetric — USA Hourly to Salary Calculator
 
+
+
 A fast, static, SEO-optimized **USA Hourly to Salary Calculator** built with React, TypeScript, Vite, and Tailwind CSS. Designed for instant deployment to **Cloudflare Pages** (build output `dist`) from the `zainremoteagency` GitHub repository—requiring zero backend, zero login, and zero API keys.
 
 ## Features
@@ -50,3 +52,4 @@ To keep initial page load fast and protect Largest Contentful Paint (LCP), avoid
 1. Attach a `ref` to the `[data-ad-slot]` container.
 2. Use an `IntersectionObserver` (`rootMargin: '200px'`) to dynamically append your verified Adsterra `<script>` element only when the slot approaches the viewport (or after initial hydration via `requestIdleCallback` for above-the-fold slots).
 3. Keep the `min-h-[...]` wrapper classes intact so layout height stays reserved before the creative renders.
+**Live site:** https://hourly-to-salary-calculator-t1i.pages.dev/
