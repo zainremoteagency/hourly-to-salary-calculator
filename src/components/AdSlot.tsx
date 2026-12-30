@@ -24,7 +24,7 @@ interface AdSlotProps {
  * 3. Minimum 24px (my-6) vertical clearance from interactive inputs & buttons.
  * 4. No popunders, no social bars, and no deceptive close/download buttons.
  */
-export const AdSlot: React.FC<AdSlotProps> = ({variant, className = ''}) => {
+export const AdSlot: React.FC<AdSlotProps> = ({variant, className = ''}) => { if (variant !== 'sidebar-300x250') return null;
   if (variant === 'leaderboard-728x90') {
     return (
       <aside
@@ -56,15 +56,7 @@ export const AdSlot: React.FC<AdSlotProps> = ({variant, className = ''}) => {
         <span className="text-[11px] font-medium tracking-wide text-slate-400 mb-1.5 select-none">
           Advertisement
         </span>
-        {/* ADSTERRA_300x250_SIDEBAR_SLOT: Insert verified 300x250 medium rectangle script here */}
-        <div
-          data-ad-slot="adsterra-300x250-sidebar"
-          className="w-full max-w-[300px] min-h-[250px] rounded-lg border border-dashed border-slate-300 bg-slate-100/80 flex flex-col items-center justify-center px-4 text-center"
-        >
-          <span className="text-xs text-slate-500 font-medium">
-            Reserved Ad Slot · 300 × 250 Rectangle
-          </span>
-        </div>
+        <iframe title="Advertisement" width={300} height={250} style={{border: 0, overflow: 'hidden'}} scrolling="no" srcDoc={`<script type="text/javascript">atOptions = {'key' : '29619ffae0b8eec1d1392d5cf7c7ff0f', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {}};</script><script type="text/javascript" src="//bauval.org/22/29619ffae0b8eec1d1392d5cf7c7ff0f"></script>`} />
       </aside>
     );
   }
