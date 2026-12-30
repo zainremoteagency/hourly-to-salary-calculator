@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update sitemap URL after deploying to Cloudflare Pages or custom domain
+Sitemap: https://hourly-to-salary-calculator.pages.dev/sitemap.xml

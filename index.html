@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hourly to Salary Calculator — Convert Hourly Wage to Annual Salary</title>
+    <meta
+      name="description"
+      content="Convert your US hourly wage into annual, monthly, semi-monthly, bi-weekly, and weekly gross salary. Includes overtime, unpaid weeks off, and pay period breakdowns."
+    />
+    <meta name="robots" content="index, follow" />
+    <!-- Replace canonical URL below with your production Cloudflare Pages or custom domain -->
+    <link rel="canonical" href="https://hourly-to-salary-calculator.pages.dev/" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="WageMetric" />
+    <meta property="og:url" content="https://hourly-to-salary-calculator.pages.dev/" />
+    <meta property="og:title" content="Hourly to Salary Calculator — Convert Hourly Wage to Annual Salary" />
+    <meta
+      property="og:description"
+      content="Convert your US hourly wage into annual, monthly, semi-monthly, bi-weekly, and weekly gross salary with overtime and unpaid leave adjustments."
+    />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Hourly to Salary Calculator — Convert Hourly Wage to Annual Salary" />
+    <meta
+      name="twitter:description"
+      content="Instantly calculate annual, monthly, bi-weekly, and weekly gross salary from any US hourly rate, including overtime and unpaid weeks off."
+    />
+
+    <meta name="theme-color" content="#0B192C" />
+
+    <!-- Domain Typography: Plus Jakarta Sans (Display), DM Sans (Prose), IBM Plex Mono (Tabular Financial Figures) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=IBM+Plex+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data: WebApplication + FAQPage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "Hourly to Salary Calculator",
+            "alternateName": "WageMetric USA Hourly to Salary Calculator",
+            "url": "https://hourly-to-salary-calculator.pages.dev/",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "All",
+            "browserRequirements": "Requires JavaScript",
+            "description": "Free USA Hourly to Salary Calculator to convert hourly wages into annual, monthly, semi-monthly, bi-weekly, weekly, and daily gross pay with overtime and unpaid time off.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How do I convert an hourly wage to an annual salary?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Multiply your hourly wage by the number of hours you work per week, then multiply by the number of paid weeks in a year (typically 52 for full-time employment). For example, $25 per hour × 40 hours × 52 weeks equals $52,000 per year."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How much is $25 an hour annually?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "At a standard full-time schedule of 40 hours per week for 52 weeks (2,080 hours per year), $25 per hour equals $52,000 per year gross, or $4,333.33 per month, $2,000.00 bi-weekly, and $1,000.00 per week before taxes."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the difference between bi-weekly and semi-monthly pay?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Bi-weekly pay occurs every two weeks, resulting in 26 paychecks per year (with two months having three paychecks). Semi-monthly pay occurs twice a month on fixed dates such as the 1st and 15th, resulting in 24 slightly larger paychecks per year."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does overtime affect my annual salary?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Under the U.S. Fair Labor Standards Act (FLSA), non-exempt hourly employees typically earn 1.5× their regular hourly rate for hours worked beyond 40 in a workweek. Working just 5 overtime hours per week at $25/hour adds $9,750 in gross annual income over 52 weeks."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How should I account for unpaid time off or vacation?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "If you do not receive paid vacation or holidays, subtract your unpaid weeks off from 52 weeks. For instance, taking 2 unpaid weeks off leaves 50 paid working weeks (2,000 hours at 40 hours/week), reducing a $25/hour annual gross from $52,000 to $50,000."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are the results gross pay or net take-home pay?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "All results represent gross pay before taxes and payroll deductions. Your actual net take-home paycheck will be lower after federal income tax, state and local taxes, Social Security (6.2%), Medicare (1.45%), health insurance premiums, and retirement contributions."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How many working hours are in a standard U.S. work year?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A standard full-time U.S. work year is 2,080 hours, calculated as 40 hours per week multiplied by 52 weeks. A quick mental shortcut is to double your hourly rate and add three zeros: $25/hour becomes roughly $50,000 (exact is $52,000)."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased selection:bg-emerald-600/15 selection:text-emerald-900">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

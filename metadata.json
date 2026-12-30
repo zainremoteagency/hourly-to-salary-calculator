@@ -1,0 +1,6 @@
+{
+  "name": "Hourly to Salary Calculator — WageMetric",
+  "description": "Convert any US hourly wage to annual, monthly, semi-monthly, bi-weekly, weekly, and daily gross salary with overtime, unpaid time off, and payroll breakdowns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
